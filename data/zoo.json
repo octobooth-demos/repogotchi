@@ -1,0 +1,6897 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-11-30T12:02:53.598Z",
+ "owner": "helaili",
+ "repoCount": 81,
+ "repos": [
+  {
+   "owner": "helaili",
+   "name": ".github",
+   "url": "https://github.com/helaili/.github",
+   "description": "My GitHub Defaults",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-05-28T07:29:25Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "action-list-app",
+   "url": "https://github.com/helaili/action-list-app",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-03-10T17:40:53Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 4,
+    "majorBehind": 4,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.6.3",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "smee-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.2",
+      "latest": "5.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.0.1",
+      "latest": "14.3.7",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "nock",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.0.5",
+      "latest": "15.0.7",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "actions-showcase",
+   "url": "https://github.com/helaili/actions-showcase",
+   "description": "A showcase for GitHub Actions!",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 9,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2021-01-08T10:26:52Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 24,
+    "majorBehind": 18,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "sass-loader",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.0.2",
+      "latest": "17.1.1",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/eslint-config-standard",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.1.0",
+      "latest": "9.0.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.7.2",
+      "latest": "10.16.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-vue",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.2",
+      "latest": "10.13.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-promise",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.2.1",
+      "latest": "7.3.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "vue-router",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.5",
+      "latest": "5.5.3",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "axios",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.19.2",
+      "latest": "1.21.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vue",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.6.11",
+      "latest": "3.5.46",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vuex",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.2",
+      "latest": "4.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/cli-plugin-babel",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.3.1",
+      "latest": "5.0.9",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/cli-plugin-e2e-cypress",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.3.1",
+      "latest": "5.0.9",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/cli-plugin-eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.3.1",
+      "latest": "5.0.9",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 21
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "agentconfig.org",
+   "url": "https://github.com/helaili/agentconfig.org",
+   "description": "Elevate your AI assistants by configuring them for any role or workflow. Explore the primitives that unlock their full potential.",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-04-23T11:54:17Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 1,
+    "prsMerged": 1,
+    "lastPrAt": "2026-04-23T10:21:12Z",
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": true,
+     "agentsMd": true,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "aic-budget-control",
+   "url": "https://github.com/helaili/aic-budget-control",
+   "description": "",
+   "language": null,
+   "languageColor": null,
+   "stars": 1,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-06-24T11:14:19Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "automatic-octo-spork",
+   "url": "https://github.com/helaili/automatic-octo-spork",
+   "description": "A multi-purpose system that is automated",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-01-01T08:41:36Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 95,
+    "majorBehind": 74,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.20.0",
+      "latest": "12.0.3",
+      "majorsBehind": 11,
+      "status": "outdated"
+     },
+     {
+      "name": "glob",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.13",
+      "latest": "15.0.0",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "validator",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.41.2",
+      "latest": "13.15.35",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~17.3.1",
+      "latest": "27.0.0",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.4.0",
+      "latest": "10.6.2",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "helmet",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.9.1",
+      "latest": "8.3.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "gulp-autoprefixer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.3.1",
+      "latest": "10.0.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "gulp-mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.2",
+      "latest": "10.0.1",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "connect-mongo",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.8.1",
+      "latest": "6.0.0",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "karma",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.37",
+      "latest": "6.4.4",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "should",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.0.1",
+      "latest": "13.2.3",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "supertest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.1",
+      "latest": "7.3.2",
+      "majorsBehind": 6,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "aws-instance-ripper",
+   "url": "https://github.com/helaili/aws-instance-ripper",
+   "description": "Control your AWS usage",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2026-11-04T13:19:17Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "aws-instance-ripper-issue-reporter",
+   "url": "https://github.com/helaili/aws-instance-ripper-issue-reporter",
+   "description": "Report on the result of the aws-instance-ripper GitHub Action",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2019-05-10T08:16:10Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 1,
+    "majorBehind": 1,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "actions-toolkit",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "2.0.0",
+      "latest": "6.0.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "azure-bookstore",
+   "url": "https://github.com/helaili/azure-bookstore",
+   "description": "",
+   "language": "Shell",
+   "languageColor": "#89e051",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2019-10-24T08:06:26Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 2
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "cd-poc-cd",
+   "url": "https://github.com/helaili/cd-poc-cd",
+   "description": "CD pipeline with Actions by @helaili",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-03-03T10:26:20Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "cd-poc-front",
+   "url": "https://github.com/helaili/cd-poc-front",
+   "description": "CD pipeline with Actions by @helaili",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-03-01T14:12:50Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "ChangeNow",
+   "url": "https://github.com/helaili/ChangeNow",
+   "description": "Continuous delivery enabled Node/Vue/Element demo app",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2017-05-21T18:12:23Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [
+     "ruby"
+    ],
+    "partial": true,
+    "total": 70,
+    "majorBehind": 54,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "chromedriver",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.27.2",
+      "latest": "158.0.1",
+      "majorsBehind": 156,
+      "status": "outdated"
+     },
+     {
+      "name": "sinon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.17.7",
+      "latest": "22.1.0",
+      "majorsBehind": 21,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-config-standard",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.2.1",
+      "latest": "17.1.0",
+      "majorsBehind": 11,
+      "status": "outdated"
+     },
+     {
+      "name": "copy-webpack-plugin",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.1",
+      "latest": "14.0.0",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.2.0",
+      "latest": "12.0.3",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "ora",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.1.0",
+      "latest": "10.0.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "css-loader",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.26.1",
+      "latest": "7.1.5",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.14.1",
+      "latest": "10.16.0",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "cross-env",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.4",
+      "latest": "10.1.0",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "webpack-dev-middleware",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.10.0",
+      "latest": "8.6.3",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-html",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.0",
+      "latest": "8.2.1",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "file-loader",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.10.0",
+      "latest": "6.2.0",
+      "majorsBehind": 6,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "CI-Gazer",
+   "url": "https://github.com/helaili/CI-Gazer",
+   "description": "Report test executions to GitHub through the status API",
+   "language": "Java",
+   "languageColor": "#b07219",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-06-27T14:10:33Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "citybike",
+   "url": "https://github.com/helaili/citybike",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2015-02-05T13:29:47Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "cloudmanager",
+   "url": "https://github.com/helaili/cloudmanager",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2014-04-03T17:40:26Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "codespace_oddity",
+   "url": "https://github.com/helaili/codespace_oddity",
+   "description": "",
+   "language": "Vue",
+   "languageColor": "#41b883",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "codespaces_config",
+   "lastCommitAt": "2020-10-07T09:51:36Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 18,
+    "majorBehind": 12,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@nuxtjs/eslint-config",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.0",
+      "latest": "12.0.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxtjs/eslint-config-typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.0.0",
+      "latest": "12.1.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "babel-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.1.0",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.1.0",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.5.0",
+      "latest": "10.16.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-nuxt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "4.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "ts-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.1.3",
+      "latest": "29.4.15",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/typescript-runtime",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "3.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.14.0",
+      "latest": "4.7.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxtjs/eslint-module",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.0",
+      "latest": "4.1.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/typescript-build",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.2",
+      "latest": "3.0.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/test-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.3",
+      "latest": "2.6.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "collaborator",
+   "url": "https://github.com/helaili/collaborator",
+   "description": "Repository collaborator management as code",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-06-25T08:50:59Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 30,
+    "majorBehind": 14,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^20.17.48",
+      "latest": "26.6.11",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "@github/local-action",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.2.1",
+      "latest": "7.0.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/types",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^14.1.0",
+      "latest": "18.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/github",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.0.1",
+      "latest": "9.1.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.11.1",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.8.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@eslint/compat",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.9",
+      "latest": "2.1.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@jest/globals",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.7.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@rollup/plugin-commonjs",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^28.0.1",
+      "latest": "29.0.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.5.14",
+      "latest": "30.0.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.27.0",
+      "latest": "10.16.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^28.11.0",
+      "latest": "29.17.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 8
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "copilot-mission-control",
+   "url": "https://github.com/helaili/copilot-mission-control",
+   "description": "",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 1,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-06-19T09:46:52Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 17,
+    "majorBehind": 5,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "jsdom",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.1.1",
+      "latest": "31.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt-auth-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.5.29",
+      "latest": "0.6.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^25.9.1",
+      "latest": "26.6.11",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vitest/coverage-v8",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.1.7",
+      "latest": "5.1.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.1.7",
+      "latest": "5.1.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 7
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 6,
+    "files": {
+     "instructions": true,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "copilot-web-client",
+   "url": "https://github.com/helaili/copilot-web-client",
+   "description": "Web Client using Copilot SDK",
+   "language": "Vue",
+   "languageColor": "#41b883",
+   "stars": 1,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-02-04T20:31:00Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 11,
+    "majorBehind": 6,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@github/copilot-sdk",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.1.20",
+      "latest": "1.0.34",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.39.2",
+      "latest": "10.16.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt-auth-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.5.28",
+      "latest": "0.6.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vue-router",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.6.4",
+      "latest": "5.5.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^25.0.10",
+      "latest": "26.6.11",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vuetify",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.11.8",
+      "latest": "4.3.5",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "deploy",
+   "url": "https://github.com/helaili/deploy",
+   "description": "A Probot app to trigger deployments on GitHub",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 22,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-08-14T12:52:42Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 19,
+     "title": "HttpError: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://developer.github...",
+     "url": "https://github.com/helaili/deploy/issues/19",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 6,
+    "majorBehind": 6,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^22.4.3",
+      "latest": "30.5.2",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.5.0",
+      "latest": "14.3.7",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "standard",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^10.0.3",
+      "latest": "17.1.2",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "smee-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.2",
+      "latest": "5.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "nodemon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.17.2",
+      "latest": "3.1.14",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "probot-config",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.1.0",
+      "latest": "1.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "ea-repo-list",
+   "url": "https://github.com/helaili/ea-repo-list",
+   "description": "A GitHub Action that retrieves all **internal** repositories from your GitHub Enterprise Account. ",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 6,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2021-11-15T08:46:37Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 3,
+    "majorBehind": 3,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@octokit/auth-action",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.3.1",
+      "latest": "6.0.3",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/rest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^18.0.12",
+      "latest": "22.0.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.6",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "enterprise-showcase",
+   "url": "https://github.com/helaili/enterprise-showcase",
+   "description": "",
+   "language": "Vue",
+   "languageColor": "#41b883",
+   "stars": 33,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-01-17T14:07:10Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 20,
+    "majorBehind": 14,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@nuxtjs/eslint-config",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.0",
+      "latest": "12.0.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxtjs/eslint-config-typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.0.0",
+      "latest": "12.1.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "babel-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.5.0",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.5.0",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.10.0",
+      "latest": "10.16.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-nuxt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "4.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "ts-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.4.1",
+      "latest": "29.4.15",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/content",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.11.1",
+      "latest": "3.17.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.14.6",
+      "latest": "4.7.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxtjs/eslint-module",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.0",
+      "latest": "4.1.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/typescript-runtime",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.0",
+      "latest": "3.0.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "fuse.js",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.4.6",
+      "latest": "7.5.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 30
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "everyone.app",
+   "url": "https://github.com/helaili/everyone.app",
+   "description": "Maintains a team with all your organization's members",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 17,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2021-01-05T09:24:37Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 4,
+    "majorBehind": 4,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^10.9.3",
+      "latest": "14.3.7",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.4.0",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "smee-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.1.0",
+      "latest": "5.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "nock",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.0.4",
+      "latest": "15.0.7",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 20
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "explore",
+   "url": "https://github.com/helaili/explore",
+   "description": "Community-curated topic pages on GitHub",
+   "language": "Ruby",
+   "languageColor": "#701516",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2018-09-03T07:21:27Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "ruby"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "gh-insights-logstash",
+   "url": "https://github.com/helaili/gh-insights-logstash",
+   "description": "",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2023-06-28T15:51:11Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "gh-migrate-secrets",
+   "url": "https://github.com/helaili/gh-migrate-secrets",
+   "description": "",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-01-11T20:33:26Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "go"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "gh-patrol",
+   "url": "https://github.com/helaili/gh-patrol",
+   "description": "Automate fine-grained PAT approval in GitHub",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 2,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-05-21T10:58:53Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 9,
+    "majorBehind": 6,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^18.x",
+      "latest": "26.6.11",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.0",
+      "latest": "7.0.2",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/auth-app",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.1",
+      "latest": "8.3.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/rest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^20.1.0",
+      "latest": "22.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.7.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "rimraf",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.0",
+      "latest": "6.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "gh-ssh-cert",
+   "url": "https://github.com/helaili/gh-ssh-cert",
+   "description": "Request a new ssh certificate from GitHub",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-03-22T16:03:23Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "go"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "gh-ssh-cert-please",
+   "url": "https://github.com/helaili/gh-ssh-cert-please",
+   "description": "Request a fresh SSH Certificate",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-05-16T16:22:43Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "go"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "ghe-billing-analyst",
+   "url": "https://github.com/helaili/ghe-billing-analyst",
+   "description": "Read-only Copilot skill to analyse GitHub Enterprise cost centers, budgets and Copilot AI credit capacity per user",
+   "language": "Python",
+   "languageColor": "#3572A5",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-09-30T16:29:55Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "ghe-user-psycho-killer",
+   "url": "https://github.com/helaili/ghe-user-psycho-killer",
+   "description": "Suspend GitHub Enterprise users who don't belong to a specific org",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 6,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2018-03-19T15:32:14Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 1,
+     "title": "Failed => x509 certificate signed unknown authority ",
+     "url": "https://github.com/helaili/ghe-user-psycho-killer/issues/1",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "GHRemote",
+   "url": "https://github.com/helaili/GHRemote",
+   "description": "Some Webhooks and toys for GitHub",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 1,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-01-06T09:44:30Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 90,
+    "majorBehind": 72,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.20.0",
+      "latest": "12.0.3",
+      "majorsBehind": 11,
+      "status": "outdated"
+     },
+     {
+      "name": "glob",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.13",
+      "latest": "15.0.0",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "validator",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.41.2",
+      "latest": "13.15.35",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.4.0",
+      "latest": "10.6.2",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "helmet",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.9.1",
+      "latest": "8.3.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "gulp-autoprefixer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.3.1",
+      "latest": "10.0.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "gulp-mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.2",
+      "latest": "10.0.1",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "connect-mongo",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.8.1",
+      "latest": "6.0.0",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "karma",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.37",
+      "latest": "6.4.4",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "should",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.0.1",
+      "latest": "13.2.3",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "supertest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.1",
+      "latest": "7.3.2",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "chalk",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.1.0",
+      "latest": "6.0.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-app-installations",
+   "url": "https://github.com/helaili/github-app-installations",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2022-07-16T13:15:33Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 3,
+    "majorBehind": 3,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@octokit/auth-app",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.4",
+      "latest": "8.3.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/rest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^19.0.3",
+      "latest": "22.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.9.0",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-app-sandbox",
+   "url": "https://github.com/helaili/github-app-sandbox",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-11-04T09:39:43Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 3,
+    "majorBehind": 1,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "dotenv",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^17.2.3",
+      "latest": "18.0.10",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-graphql-action",
+   "url": "https://github.com/helaili/github-graphql-action",
+   "description": "An action which executes graphql queries",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 71,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-03-26T11:22:55Z",
+   "openIssues": 2,
+   "issues": [
+    {
+     "number": 3,
+     "title": "[Test]Third issue",
+     "url": "https://github.com/helaili/github-graphql-action/issues/3",
+     "copilot": false
+    },
+    {
+     "number": 2,
+     "title": "[Test]Second issue",
+     "url": "https://github.com/helaili/github-graphql-action/issues/2",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 5,
+    "majorBehind": 5,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@octokit/graphql",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.3.1",
+      "latest": "9.0.6",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^25.1.0",
+      "latest": "30.5.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "actions-toolkit",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.0.1",
+      "latest": "6.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "axios",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.18.1",
+      "latest": "1.21.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "node-yaml",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.1",
+      "latest": "4.0.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 11
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-oidc-auth",
+   "url": "https://github.com/helaili/github-oidc-auth",
+   "description": "Retrieve a GitHub scoped token from the github-oidc-auth-app so you can access 3rd party ressources from GitHub Actions with no secret and no PAT",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 4,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2023-06-07T07:54:30Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 2,
+     "title": "Returned token should be declared secret",
+     "url": "https://github.com/helaili/github-oidc-auth/issues/2",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 14,
+    "majorBehind": 13,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "eslint-config-standard-with-typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^34.0.1",
+      "latest": "43.0.1",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^18.16.1",
+      "latest": "26.6.11",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/github",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.1.1",
+      "latest": "9.1.1",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@typescript-eslint/eslint-plugin",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.59.1",
+      "latest": "8.74.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-n",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^15.7.0",
+      "latest": "18.6.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.10.0",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typed-rest-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.8.9",
+      "latest": "3.1.3",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.39.0",
+      "latest": "10.16.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.4",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@vercel/ncc",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.36.1",
+      "latest": "0.45.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-promise",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.1",
+      "latest": "7.3.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.5.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 1
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-oidc-auth-app",
+   "url": "https://github.com/helaili/github-oidc-auth-app",
+   "description": "An OIDC client to retrieve a GitHub API scoped token from within an Actions workflow",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 33,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2023-07-28T01:29:04Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "go"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 1
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-oidc-auth-site",
+   "url": "https://github.com/helaili/github-oidc-auth-site",
+   "description": "",
+   "language": "Vue",
+   "languageColor": "#41b883",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2023-06-07T07:53:53Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 24,
+    "majorBehind": 19,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@tsconfig/node18",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.0.1",
+      "latest": "18.2.8",
+      "majorsBehind": 16,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/jsdom",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^21.1.1",
+      "latest": "30.0.0",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "jsdom",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^22.0.0",
+      "latest": "31.0.1",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^18.16.8",
+      "latest": "26.6.11",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-cypress",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.13.3",
+      "latest": "7.2.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.31.0",
+      "latest": "5.1.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "cypress",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^12.12.0",
+      "latest": "16.4.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "vite",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.3.5",
+      "latest": "8.4.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/eslint-config-prettier",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.1.0",
+      "latest": "10.2.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@vue/eslint-config-typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.0.3",
+      "latest": "14.9.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@vitejs/plugin-vue",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.2.3",
+      "latest": "6.0.11",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.39.0",
+      "latest": "10.16.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-prometheus-client",
+   "url": "https://github.com/helaili/github-prometheus-client",
+   "description": "",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2022-11-11T22:20:17Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "go"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "github-slideshow",
+   "url": "https://github.com/helaili/github-slideshow",
+   "description": "A robot powered training repository :robot:",
+   "language": "Ruby",
+   "languageColor": "#701516",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-09-09T03:15:20Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 1,
+     "title": "Getting Started with GitHub",
+     "url": "https://github.com/helaili/github-slideshow/issues/1",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "ruby"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "golden-gate",
+   "url": "https://github.com/helaili/golden-gate",
+   "description": "A custom deployment protection app for GitHub Actions",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-03-11T19:40:24Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 8,
+    "majorBehind": 6,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^20.x",
+      "latest": "26.6.11",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-rest-endpoint-methods",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.3.1",
+      "latest": "18.0.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.0",
+      "latest": "7.0.2",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/auth-app",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.1.5",
+      "latest": "8.3.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.4",
+      "latest": "7.0.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "rimraf",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.0",
+      "latest": "6.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "Goodies",
+   "url": "https://github.com/helaili/Goodies",
+   "description": "Samples of cool rendering/diff features",
+   "language": "Jupyter Notebook",
+   "languageColor": "#DA5B0B",
+   "stars": 7,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-01-27T08:19:18Z",
+   "openIssues": 4,
+   "issues": [
+    {
+     "number": 10,
+     "title": "csdc",
+     "url": "https://github.com/helaili/Goodies/issues/10",
+     "copilot": false
+    },
+    {
+     "number": 9,
+     "title": "Feature #4",
+     "url": "https://github.com/helaili/Goodies/issues/9",
+     "copilot": false
+    },
+    {
+     "number": 8,
+     "title": "Feature #1",
+     "url": "https://github.com/helaili/Goodies/issues/8",
+     "copilot": false
+    },
+    {
+     "number": 7,
+     "title": "Third note",
+     "url": "https://github.com/helaili/Goodies/issues/7",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "helaili-old.github.io",
+   "url": "https://github.com/helaili/helaili-old.github.io",
+   "description": "My blog - https://helaili.github.io",
+   "language": "CSS",
+   "languageColor": "#663399",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-02-22T10:47:56Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "hubot",
+   "url": "https://github.com/helaili/hubot",
+   "description": "A customizable life embetterment robot.",
+   "language": "CoffeeScript",
+   "languageColor": "#244776",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-03-21T15:19:56Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 16,
+    "majorBehind": 12,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "sinon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.17.0",
+      "latest": "22.1.0",
+      "majorsBehind": 21,
+      "status": "outdated"
+     },
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.0",
+      "latest": "12.0.3",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "chalk",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "6.0.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "log",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "1.4.0",
+      "latest": "6.3.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "chai",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~2.1.0",
+      "latest": "6.3.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "async",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": ">=0.1.0 <1.0.0",
+      "latest": "3.2.6",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "cline",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.8.2",
+      "latest": "3.0.76",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "express",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.21.2",
+      "latest": "5.3.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "sinon-chai",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.8.0",
+      "latest": "4.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "connect-multiparty",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.5",
+      "latest": "2.2.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "hubot-mock-adapter",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "2.3.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "mockery",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.4.0",
+      "latest": "2.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "hubot-deploy",
+   "url": "https://github.com/helaili/hubot-deploy",
+   "description": ":rocket: GitHub Flow via hubot",
+   "language": "CoffeeScript",
+   "languageColor": "#244776",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-10-21T09:40:45Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 14,
+    "majorBehind": 9,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "hubot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": ">=2.7.2 <=2.13.2",
+      "latest": "14.1.1",
+      "majorsBehind": 12,
+      "status": "outdated"
+     },
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~2.2.5",
+      "latest": "12.0.3",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "ip-address",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "5.0.2",
+      "latest": "10.7.7",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "chai",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.0.3",
+      "latest": "6.3.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "inflection",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "1.3.6",
+      "latest": "3.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "coffeelint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.14.2",
+      "latest": "2.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "octonode",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "0.7.4",
+      "latest": "0.10.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "timeago",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "0.1.0",
+      "latest": "1.6.7",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "hubot-mock-adapter",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "1.0.0",
+      "latest": "2.3.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "hubot-github-tfs",
+   "url": "https://github.com/helaili/hubot-github-tfs",
+   "description": "Hubot Script to interact with TFS",
+   "language": "CoffeeScript",
+   "languageColor": "#244776",
+   "stars": 5,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2016-06-10T12:29:43Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 14,
+    "majorBehind": 12,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "sinon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.13.0",
+      "latest": "22.1.0",
+      "majorsBehind": 21,
+      "status": "outdated"
+     },
+     {
+      "name": "hubot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "2.x",
+      "latest": "14.1.1",
+      "majorsBehind": 12,
+      "status": "outdated"
+     },
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.0",
+      "latest": "12.0.3",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "nock",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.7.2",
+      "latest": "15.0.7",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "chai",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.1",
+      "latest": "6.3.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "matchdep",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.3.0",
+      "latest": "2.0.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "sinon-chai",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.7.0",
+      "latest": "4.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.4.5",
+      "latest": "1.6.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-cli",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.1.13",
+      "latest": "1.5.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-contrib-watch",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.6.1",
+      "latest": "1.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-mocha-test",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.7",
+      "latest": "0.13.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-release",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.11.0",
+      "latest": "0.14.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "humongolf",
+   "url": "https://github.com/helaili/humongolf",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2015-05-04T19:44:22Z",
+   "openIssues": 15,
+   "issues": [
+    {
+     "number": 18,
+     "title": "www.golfballs.com integration",
+     "url": "https://github.com/helaili/humongolf/issues/18",
+     "copilot": false
+    },
+    {
+     "number": 17,
+     "title": "www.globalgolf.com Integration",
+     "url": "https://github.com/helaili/humongolf/issues/17",
+     "copilot": false
+    },
+    {
+     "number": 16,
+     "title": "Fix ball details page",
+     "url": "https://github.com/helaili/humongolf/issues/16",
+     "copilot": false
+    },
+    {
+     "number": 15,
+     "title": "Implement ball filters",
+     "url": "https://github.com/helaili/humongolf/issues/15",
+     "copilot": false
+    },
+    {
+     "number": 14,
+     "title": "Implement ball search",
+     "url": "https://github.com/helaili/humongolf/issues/14",
+     "copilot": false
+    },
+    {
+     "number": 13,
+     "title": "Gather data for  balls - Volvik",
+     "url": "https://github.com/helaili/humongolf/issues/13",
+     "copilot": false
+    },
+    {
+     "number": 12,
+     "title": "Gather data for  balls - Pinnacle",
+     "url": "https://github.com/helaili/humongolf/issues/12",
+     "copilot": false
+    },
+    {
+     "number": 11,
+     "title": "Gather data for  balls - Wilson",
+     "url": "https://github.com/helaili/humongolf/issues/11",
+     "copilot": false
+    },
+    {
+     "number": 10,
+     "title": "Gather data for  balls - Taylormade",
+     "url": "https://github.com/helaili/humongolf/issues/10",
+     "copilot": false
+    },
+    {
+     "number": 9,
+     "title": "Gather data for  balls - Srixon",
+     "url": "https://github.com/helaili/humongolf/issues/9",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 45,
+    "majorBehind": 35,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "glob",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.2.9",
+      "latest": "15.0.0",
+      "majorsBehind": 12,
+      "status": "outdated"
+     },
+     {
+      "name": "should",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.3.1",
+      "latest": "13.2.3",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "helmet",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.2.1",
+      "latest": "8.3.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "supertest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.1",
+      "latest": "7.3.2",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "connect-mongo",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "6.0.0",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "mongoose",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.8.8",
+      "latest": "9.13.1",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "karma",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.0",
+      "latest": "6.4.4",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-contrib-uglify",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "5.2.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-contrib-cssmin",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.9.0",
+      "latest": "5.0.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "load-grunt-tasks",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "5.1.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "karma-jasmine",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.2.1",
+      "latest": "5.1.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "forever",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.11.0",
+      "latest": "4.0.3",
+      "majorsBehind": 4,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "humongolf-crawler",
+   "url": "https://github.com/helaili/humongolf-crawler",
+   "description": "",
+   "language": "Java",
+   "languageColor": "#b07219",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2015-05-18T09:44:58Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 1,
+     "title": "Implement golf galaxy crawler",
+     "url": "https://github.com/helaili/humongolf-crawler/issues/1",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "introduction-to-github",
+   "url": "https://github.com/helaili/introduction-to-github",
+   "description": "Course repo for Learning Lab course \"Introduction to GitHub\". Template repo ➡️",
+   "language": null,
+   "languageColor": null,
+   "stars": 1,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2020-03-16T15:43:41Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "jekyll-action",
+   "url": "https://github.com/helaili/jekyll-action",
+   "description": "A GitHub Action to publish Jekyll based content as a GitHub Pages site",
+   "language": "Shell",
+   "languageColor": "#89e051",
+   "stars": 247,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2023-06-06T08:33:31Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 167,
+     "title": "Mark this repo as public archive",
+     "url": "https://github.com/helaili/jekyll-action/issues/167",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "jq-action",
+   "url": "https://github.com/helaili/jq-action",
+   "description": "A GitHub Action to run jq",
+   "language": "Dockerfile",
+   "languageColor": "#384d54",
+   "stars": 1,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2019-03-12T14:01:33Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "kb-experiment",
+   "url": "https://github.com/helaili/kb-experiment",
+   "description": "",
+   "language": "Ruby",
+   "languageColor": "#701516",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2017-11-28T11:02:59Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "ruby"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "m2github",
+   "url": "https://github.com/helaili/m2github",
+   "description": "Intercept build events in Maven and generate GitHub status",
+   "language": "Java",
+   "languageColor": "#b07219",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-07-20T19:54:05Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "mms-client",
+   "url": "https://github.com/helaili/mms-client",
+   "description": "simple implementation of a multi-threaded Java MMS client",
+   "language": "Java",
+   "languageColor": "#b07219",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2015-01-05T13:15:32Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "maven"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "MongoDBLogstashPlugin",
+   "url": "https://github.com/helaili/MongoDBLogstashPlugin",
+   "description": "",
+   "language": "Ruby",
+   "languageColor": "#701516",
+   "stars": 4,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2014-06-04T14:11:03Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 1,
+     "title": "Any plans to support logstash 2.x",
+     "url": "https://github.com/helaili/MongoDBLogstashPlugin/issues/1",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "mongogle",
+   "url": "https://github.com/helaili/mongogle",
+   "description": "A GUI client for MongoDB",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2015-02-20T10:32:07Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "MongoTrigger",
+   "url": "https://github.com/helaili/MongoTrigger",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2014-09-15T13:13:26Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 7,
+    "majorBehind": 4,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "debug",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.7.4",
+      "latest": "4.4.3",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "express",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.4.8",
+      "latest": "5.3.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "static-favicon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.0.0",
+      "latest": "2.0.0-alpha",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "body-parser",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~1.0.0",
+      "latest": "2.4.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "mongraph",
+   "url": "https://github.com/helaili/mongraph",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": true,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2014-10-04T05:31:52Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 45,
+    "majorBehind": 35,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "glob",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.2.9",
+      "latest": "15.0.0",
+      "majorsBehind": 12,
+      "status": "outdated"
+     },
+     {
+      "name": "should",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.3.1",
+      "latest": "13.2.3",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "helmet",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.2.1",
+      "latest": "8.3.0",
+      "majorsBehind": 8,
+      "status": "outdated"
+     },
+     {
+      "name": "supertest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.1",
+      "latest": "7.3.2",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "connect-mongo",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "6.0.0",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "mongoose",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~3.8.8",
+      "latest": "9.13.1",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "karma",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.12.0",
+      "latest": "6.4.4",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-contrib-uglify",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "5.2.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "grunt-contrib-cssmin",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.9.0",
+      "latest": "5.0.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "load-grunt-tasks",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.4.0",
+      "latest": "5.1.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "karma-jasmine",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.2.1",
+      "latest": "5.1.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "forever",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "~0.11.0",
+      "latest": "4.0.3",
+      "majorsBehind": 4,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "my-typescript-project",
+   "url": "https://github.com/helaili/my-typescript-project",
+   "description": "",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-01-30T19:08:01Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 12,
+    "majorBehind": 10,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@graphql-codegen/cli",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "5.0.0",
+      "latest": "8.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/client-preset",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.1.0",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-document-nodes",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-operations",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.1",
+      "latest": "7.0.2",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-resolvers",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/graphql-schema",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^14.50.0",
+      "latest": "16.0.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.3.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@apollo/client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.8.10",
+      "latest": "4.3.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "graphql",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^16.8.1",
+      "latest": "17.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "nuxt-auth-utils",
+   "url": "https://github.com/helaili/nuxt-auth-utils",
+   "description": "Add Authentication to Nuxt applications with secured & sealed cookies sessions.",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-03-19T11:06:04Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 26,
+    "majorBehind": 19,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@nuxt/devtools",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "2.0.0-beta.7",
+      "latest": "4.2.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/ui",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.21.0",
+      "latest": "4.13.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/ui-pro",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.7.0",
+      "latest": "3.3.7",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "5.6.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.0.5",
+      "latest": "5.1.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@adonisjs/hash",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.0.5",
+      "latest": "10.1.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/kit",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.15.4",
+      "latest": "4.7.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "h3",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.14.0",
+      "latest": "2.0.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "hookable",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.5.3",
+      "latest": "6.1.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "jose",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.9.6",
+      "latest": "6.2.18",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/eslint-config",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.7.6",
+      "latest": "1.17.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/module-builder",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.8.4",
+      "latest": "1.0.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "octocli",
+   "url": "https://github.com/helaili/octocli",
+   "description": "A CLI for GitHub",
+   "language": "Go",
+   "languageColor": "#00ADD8",
+   "stars": 8,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2018-06-20T07:27:28Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "octomirror-action",
+   "url": "https://github.com/helaili/octomirror-action",
+   "description": "",
+   "language": "Shell",
+   "languageColor": "#89e051",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-11-03T23:17:18Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 20,
+    "majorBehind": 13,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@github/local-action",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.2",
+      "latest": "7.0.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^22.7.7",
+      "latest": "26.6.11",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.11.1",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.57.0",
+      "latest": "10.16.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.6.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.2",
+      "latest": "7.0.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@jest/globals",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.7.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.5.13",
+      "latest": "30.0.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vercel/ncc",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.38.2",
+      "latest": "0.45.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^28.8.3",
+      "latest": "29.17.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-jsonc",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.16.0",
+      "latest": "3.4.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.7.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 3
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "octomirror-ts",
+   "url": "https://github.com/helaili/octomirror-ts",
+   "description": "",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 7,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-02-20T11:16:30Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 2,
+     "title": "Handle team renaming",
+     "url": "https://github.com/helaili/octomirror-ts/issues/2",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 20,
+    "majorBehind": 15,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@octokit/openapi-types",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^24.0.0",
+      "latest": "29.0.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/openapi-types-ghec",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^24.0.0",
+      "latest": "29.0.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-paginate-rest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.4.2",
+      "latest": "16.0.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^22.13.4",
+      "latest": "26.6.11",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-enterprise-cloud",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.0.0",
+      "latest": "15.2.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-throttling",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.4.0",
+      "latest": "11.0.5",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.7.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.0.6",
+      "latest": "5.1.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/app",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^15.1.4",
+      "latest": "16.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-request-log",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.3.1",
+      "latest": "6.0.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/plugin-retry",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.1.4",
+      "latest": "8.1.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/request",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.2.2",
+      "latest": "10.0.19",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 6
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "permissions.app",
+   "url": "https://github.com/helaili/permissions.app",
+   "description": "An app that automatically grant teams the right permission when a repository is created within a GitHub organization",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 15,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2021-01-25T20:05:43Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 3,
+     "title": "Can this app be installed in GHES?",
+     "url": "https://github.com/helaili/permissions.app/issues/3",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 6,
+    "majorBehind": 5,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^10.19.0",
+      "latest": "14.3.7",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.6.3",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "smee-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.2",
+      "latest": "5.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "nock",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.0.5",
+      "latest": "15.0.7",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "js-yaml",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.0",
+      "latest": "5.5.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "project-cloner",
+   "url": "https://github.com/helaili/project-cloner",
+   "description": "Clone a GitHub Project",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-02-02T10:53:23Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 18,
+    "majorBehind": 15,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@graphql-codegen/cli",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "5.0.0",
+      "latest": "8.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/client-preset",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.1.0",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-document-nodes",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.0",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-operations",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.1",
+      "latest": "7.0.2",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@graphql-codegen/typescript-resolvers",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "4.0.1",
+      "latest": "7.0.1",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "dotenv",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^16.3.2",
+      "latest": "18.0.10",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/graphql-schema",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^14.47.1",
+      "latest": "16.0.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.3.3",
+      "latest": "7.0.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@apollo/client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.8.10",
+      "latest": "4.3.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "graphql",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^16.8.1",
+      "latest": "17.1.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "react",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^18.2.0",
+      "latest": "19.3.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "project-cloner-action",
+   "url": "https://github.com/helaili/project-cloner-action",
+   "description": "",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2024-02-02T10:50:43Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 13,
+    "majorBehind": 10,
+    "unknown": 1,
+    "outdated": [
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.10.1",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.56.0",
+      "latest": "10.16.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-github",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.10.1",
+      "latest": "6.1.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint-plugin-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^27.6.3",
+      "latest": "29.17.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@babel/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.23.9",
+      "latest": "8.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@babel/eslint-parser",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.23.9",
+      "latest": "8.1.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@babel/preset-env",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.23.9",
+      "latest": "8.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@vercel/ncc",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.38.1",
+      "latest": "0.45.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "babel-preset-jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.6.3",
+      "latest": "30.5.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^29.7.0",
+      "latest": "30.5.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 2
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "scripts",
+   "url": "https://github.com/helaili/scripts",
+   "description": "My Scripts",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-02-05T12:17:00Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "SimpleCopilotExtension",
+   "url": "https://github.com/helaili/SimpleCopilotExtension",
+   "description": "",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-03-27T12:01:44Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 5,
+    "majorBehind": 4,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^20.x",
+      "latest": "26.6.11",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.0",
+      "latest": "7.0.2",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "@octokit/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^6.1.4",
+      "latest": "7.0.8",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "rimraf",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.0",
+      "latest": "6.1.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "skills-getting-started-with-github-copilot",
+   "url": "https://github.com/helaili/skills-getting-started-with-github-copilot",
+   "description": "Exercise: Get started using GitHub Copilot",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 1,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-02-27T08:19:14Z",
+   "openIssues": 1,
+   "issues": [
+    {
+     "number": 1,
+     "title": "Exercise: Getting Started with GitHub Copilot",
+     "url": "https://github.com/helaili/skills-getting-started-with-github-copilot/issues/1",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "requirements.txt"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 4,
+    "majorBehind": null,
+    "unknown": 4,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "soloflipper",
+   "url": "https://github.com/helaili/soloflipper",
+   "description": "A standalone flipper server",
+   "language": "Ruby",
+   "languageColor": "#701516",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2017-03-27T12:04:03Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [
+     "ruby"
+    ],
+    "partial": true,
+    "total": 0,
+    "majorBehind": null,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "SpidersFromMars",
+   "url": "https://github.com/helaili/SpidersFromMars",
+   "description": "Dummy .NET Webapp for demos",
+   "language": "C#",
+   "languageColor": "#7355dd",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2018-01-22T20:26:04Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "ssh-cert-app",
+   "url": "https://github.com/helaili/ssh-cert-app",
+   "description": "A GitHub App to create SSH certificates",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-07-20T20:04:57Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 4,
+    "majorBehind": 4,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "jest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^26.6.3",
+      "latest": "30.5.2",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "smee-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.2",
+      "latest": "5.0.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.0.1",
+      "latest": "14.3.7",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "nock",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^13.0.5",
+      "latest": "15.0.7",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "test-gh-pages",
+   "url": "https://github.com/helaili/test-gh-pages",
+   "description": "",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2022-07-03T19:08:16Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "test-plan-action",
+   "url": "https://github.com/helaili/test-plan-action",
+   "description": "Manage you test plans with an automated project board",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2020-12-04T21:23:20Z",
+   "openIssues": 2,
+   "issues": [
+    {
+     "number": 44,
+     "title": "Logout",
+     "url": "https://github.com/helaili/test-plan-action/issues/44",
+     "copilot": false
+    },
+    {
+     "number": 43,
+     "title": "Login",
+     "url": "https://github.com/helaili/test-plan-action/issues/43",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 4,
+    "majorBehind": 3,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@actions/github",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.0",
+      "latest": "9.1.1",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "@actions/core",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.2.6",
+      "latest": "3.0.1",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "js-yaml",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.14.0",
+      "latest": "5.5.0",
+      "majorsBehind": 2,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "unconference",
+   "url": "https://github.com/helaili/unconference",
+   "description": "",
+   "language": "Vue",
+   "languageColor": "#41b883",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-05-20T18:29:45Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 13,
+    "majorBehind": 8,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.1.4",
+      "latest": "5.1.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/schema",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.17.3",
+      "latest": "4.7.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.17.3",
+      "latest": "4.7.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt-auth-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.5.20",
+      "latest": "0.6.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vue-router",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.5.1",
+      "latest": "5.5.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "zod",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.25.7",
+      "latest": "4.6.7",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/test-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.19.0",
+      "latest": "4.4.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vuetify",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.8.5",
+      "latest": "4.3.5",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "unconference-me",
+   "url": "https://github.com/helaili/unconference-me",
+   "description": "Manage unconference sessions",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2025-10-26T18:05:40Z",
+   "openIssues": 10,
+   "issues": [
+    {
+     "number": 54,
+     "title": "Organizers can manage events and users",
+     "url": "https://github.com/helaili/unconference-me/issues/54",
+     "copilot": true
+    },
+    {
+     "number": 38,
+     "title": "Enable immediate topic management access upon event registration",
+     "url": "https://github.com/helaili/unconference-me/issues/38",
+     "copilot": false
+    },
+    {
+     "number": 35,
+     "title": "Implement event selection UI for multi-registered users",
+     "url": "https://github.com/helaili/unconference-me/issues/35",
+     "copilot": false
+    },
+    {
+     "number": 34,
+     "title": "Restrict event visibility and topic management to registered users",
+     "url": "https://github.com/helaili/unconference-me/issues/34",
+     "copilot": false
+    },
+    {
+     "number": 33,
+     "title": "Event-Specific Topic Management: Main Plan",
+     "url": "https://github.com/helaili/unconference-me/issues/33",
+     "copilot": false
+    },
+    {
+     "number": 12,
+     "title": "Improve Accessibility and Enhance Notifications",
+     "url": "https://github.com/helaili/unconference-me/issues/12",
+     "copilot": false
+    },
+    {
+     "number": 11,
+     "title": "Add Organizer Manual Assignment Override Tools",
+     "url": "https://github.com/helaili/unconference-me/issues/11",
+     "copilot": false
+    },
+    {
+     "number": 10,
+     "title": "Implement Real-Time Assignment Refresh and Round Freezing",
+     "url": "https://github.com/helaili/unconference-me/issues/10",
+     "copilot": false
+    },
+    {
+     "number": 9,
+     "title": "Display Assignment and Notifications to Participants",
+     "url": "https://github.com/helaili/unconference-me/issues/9",
+     "copilot": false
+    },
+    {
+     "number": 2,
+     "title": "Automated Discussion Assignment for Unconference Events",
+     "url": "https://github.com/helaili/unconference-me/issues/2",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 18,
+    "majorBehind": 6,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^24.5.2",
+      "latest": "26.6.11",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/test-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.19.2",
+      "latest": "4.4.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "eslint",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^9.36.0",
+      "latest": "10.16.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt-auth-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.5.25",
+      "latest": "0.6.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vue-router",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.5.1",
+      "latest": "5.5.3",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vuetify",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.10.2",
+      "latest": "4.3.5",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 17,
+    "prsMerged": 15,
+    "lastPrAt": "2025-10-26T13:50:47Z",
+    "assignedIssues": 15,
+    "assignedOpen": 1,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": true,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "unconference-next",
+   "url": "https://github.com/helaili/unconference-next",
+   "description": "Manages unconferences",
+   "language": null,
+   "languageColor": null,
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": true,
+   "defaultBranch": null,
+   "lastCommitAt": null,
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "Unconference3",
+   "url": "https://github.com/helaili/Unconference3",
+   "description": "Yet another Unconference management app",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "main",
+   "lastCommitAt": "2026-05-20T05:33:05Z",
+   "openIssues": 5,
+   "issues": [
+    {
+     "number": 39,
+     "title": "[repo-status] Daily Status Report — April 21, 2026",
+     "url": "https://github.com/helaili/Unconference3/issues/39",
+     "copilot": false
+    },
+    {
+     "number": 34,
+     "title": "[aw] Daily Repo Status failed",
+     "url": "https://github.com/helaili/Unconference3/issues/34",
+     "copilot": false
+    },
+    {
+     "number": 10,
+     "title": "Personalized attendee agenda with calendar sync",
+     "url": "https://github.com/helaili/Unconference3/issues/10",
+     "copilot": false
+    },
+    {
+     "number": 9,
+     "title": "Session and people recommendation engine (interest-based)",
+     "url": "https://github.com/helaili/Unconference3/issues/9",
+     "copilot": false
+    },
+    {
+     "number": 8,
+     "title": "Live participation tools for sessions (Q&A, polls, collaborative notes)",
+     "url": "https://github.com/helaili/Unconference3/issues/8",
+     "copilot": false
+    }
+   ],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 25,
+    "majorBehind": 9,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^8.0.7",
+      "latest": "10.6.2",
+      "majorsBehind": 2,
+      "status": "outdated"
+     },
+     {
+      "name": "@nuxt/fonts",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.14.0",
+      "latest": "1.2.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "nuxt-auth-utils",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.5.29",
+      "latest": "0.6.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "postgres",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.4.8",
+      "latest": "4.2.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@testcontainers/postgresql",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.14.0",
+      "latest": "12.2.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "@types/nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^7.0.11",
+      "latest": "8.0.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "happy-dom",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^20.9.0",
+      "latest": "21.0.4",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "testcontainers",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^11.14.0",
+      "latest": "12.2.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.1.0",
+      "latest": "5.1.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 5,
+    "prsMerged": 3,
+    "lastPrAt": "2026-05-17T10:16:56Z",
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 1,
+    "files": {
+     "instructions": true,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "vsts-node-api-helaili",
+   "url": "https://github.com/helaili/vsts-node-api-helaili",
+   "description": "Visual Studio Team Services Client for Node.js",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2017-11-03T14:41:32Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 5,
+    "majorBehind": 3,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.1.4",
+      "latest": "7.0.2",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
+      "name": "typed-rest-client",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.12.0",
+      "latest": "3.1.3",
+      "majorsBehind": 3,
+      "status": "outdated"
+     },
+     {
+      "name": "shelljs",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.7.0",
+      "latest": "0.10.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "vsts-octobot",
+   "url": "https://github.com/helaili/vsts-octobot",
+   "description": "A probot app linking GitHub Enterprise and VSTS",
+   "language": "JavaScript",
+   "languageColor": "#f1e05a",
+   "stars": 2,
+   "isFork": false,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2018-01-22T19:32:30Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [
+     "package.json"
+    ],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 11,
+    "majorBehind": 10,
+    "unknown": 0,
+    "outdated": [
+     {
+      "name": "expect",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.20.2",
+      "latest": "30.5.2",
+      "majorsBehind": 29,
+      "status": "outdated"
+     },
+     {
+      "name": "sinon",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^4.0.2",
+      "latest": "22.1.0",
+      "majorsBehind": 18,
+      "status": "outdated"
+     },
+     {
+      "name": "probot",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^5.0.0",
+      "latest": "14.3.7",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "mocha",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^3.2.0",
+      "latest": "12.0.3",
+      "majorsBehind": 9,
+      "status": "outdated"
+     },
+     {
+      "name": "standard",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^10.0.3",
+      "latest": "17.1.2",
+      "majorsBehind": 7,
+      "status": "outdated"
+     },
+     {
+      "name": "supertest",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.0.0",
+      "latest": "7.3.2",
+      "majorsBehind": 6,
+      "status": "outdated"
+     },
+     {
+      "name": "redis",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^2.8.0",
+      "latest": "6.4.0",
+      "majorsBehind": 4,
+      "status": "outdated"
+     },
+     {
+      "name": "body-parser",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.18.2",
+      "latest": "2.4.0",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "axios",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^0.17.1",
+      "latest": "1.21.1",
+      "majorsBehind": 1,
+      "status": "outdated"
+     },
+     {
+      "name": "localtunnel",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.8.2",
+      "latest": "2.0.2",
+      "majorsBehind": 1,
+      "status": "outdated"
+     }
+    ],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  },
+  {
+   "owner": "helaili",
+   "name": "wp-upg",
+   "url": "https://github.com/helaili/wp-upg",
+   "description": "User Post Gallery (UPG) WordPress Plugin",
+   "language": "PHP",
+   "languageColor": "#4F5D95",
+   "stars": 0,
+   "isFork": true,
+   "isArchived": false,
+   "isEmpty": false,
+   "defaultBranch": "master",
+   "lastCommitAt": "2022-03-07T21:16:50Z",
+   "openIssues": 0,
+   "issues": [],
+   "deps": {
+    "manifests": [],
+    "partialEcosystems": [],
+    "partial": false,
+    "total": 0,
+    "majorBehind": 0,
+    "unknown": 0,
+    "outdated": [],
+    "botPrs": 0
+   },
+   "copilot": {
+    "prs": 0,
+    "prsMerged": 0,
+    "lastPrAt": null,
+    "assignedIssues": 0,
+    "assignedOpen": 0,
+    "reviewedPrs": 0,
+    "files": {
+     "instructions": false,
+     "agentsMd": false,
+     "agentsDir": false,
+     "instructionsDir": false,
+     "promptsDir": false,
+     "setupSteps": false
+    }
+   }
+  }
+ ]
+}
