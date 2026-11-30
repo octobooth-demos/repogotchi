@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+THESIS: Repo health you read like a pet's mood. One glance at a face, not a gauge, tells you if a repo is fed, healthy, clean, and loved by Copilot.
+OWN-WORLD: The GitHub Copilot mascot, cloned into 81 glossy cousins. Lavender-to-blue shells, cyan visor eyes, a pale lilac day-care floor in a bright booth hall.
+STORY: A visitor meets the happiest creature first, sees it smile while chores pile up around it, reads why, then wanders the rooms and adopts their own repo.
+FIRST VIEWPORT: The selected creature, alive and big, its speech line and mood chips, the wordmark with the "Made by Yohann" signature, and the zoo rooms beginning on the right.
+FORM: Day-care floor plan (candidate 6, seed 5bb0b6f5): a stage for one creature beside a wall split into rooms by dominant state. Light theme for a bright hall.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Yohann">
+  <meta name="description" content="A Tamagotchi for GitHub repos: hungry without commits, sick with outdated dependencies, dirty with open issues, very happy when Copilot is adopted.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#eceefb">
+  <title>Repogotchi: every repo is a little creature</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/ui/styles.css">
+  <link rel="stylesheet" href="./src/creature/moods.css">
+  <script type="module" src="./src/main.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#zoo" data-i18n="zoo.title">The zoo</a>
+  <header class="top">
+    <div class="brand">
+      <h1 class="wordmark">Repo<span>gotchi</span></h1>
+      <p class="tagline" data-i18n="brand.tagline">Every repo is a little creature.</p>
+    </div>
+    <p class="credit"><span data-i18n="credit.label">Made by</span> <strong>Yohann</strong></p>
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="stage-col">
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <section class="stage" id="stage" aria-labelledby="stage-name" aria-busy="true">
+        <p class="stage-loading" data-i18n="stage.loading">Waking the zoo up…</p>
+      </section>
+    </div>
+
+    <div class="wall">
+      <form class="adopt" id="adopt" novalidate>
+        <h2 class="adopt-title" data-i18n="adopt.title">Adopt a repo</h2>
+        <div class="adopt-row">
+          <label class="sr-only" for="adopt-input" data-i18n="adopt.label">Public repository</label>
+          <input id="adopt-input" name="repo" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+            placeholder="owner/name" data-i18n-placeholder="adopt.placeholder" aria-describedby="adopt-msg">
+          <button type="submit" class="btn-primary" data-i18n="adopt.button">Adopt</button>
+        </div>
+        <p class="adopt-msg" id="adopt-msg" aria-live="polite" data-i18n="adopt.help">Any public repo, read live from the GitHub API.</p>
+        <details class="token">
+          <summary data-i18n="adopt.token">Use a token (optional)</summary>
+          <label for="token-input" data-i18n="adopt.tokenLabel">GitHub token, kept in memory only</label>
+          <input id="token-input" type="password" autocomplete="off" spellcheck="false">
+          <p class="hint" data-i18n="adopt.tokenHelp">Raises the API limit. Never saved, never sent anywhere but api.github.com.</p>
+        </details>
+      </form>
+
+      <section class="zoo" id="zoo" aria-labelledby="zoo-title" tabindex="-1">
+        <header class="zoo-head">
+          <h2 id="zoo-title" data-i18n="zoo.title">The zoo</h2>
+          <p class="zoo-summary" id="zoo-summary"></p>
+        </header>
+        <div class="rooms" id="rooms"></div>
+      </section>
+    </div>
+  </main>
+
+</body>
+</html>
