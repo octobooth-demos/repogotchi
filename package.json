@@ -1,0 +1,16 @@
+{
+  "name": "repogotchi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Tamagotchi for GitHub repos: hungry without commits, sick with outdated deps, dirty with open issues, very happy when Copilot is adopted.",
+  "author": "Yohann",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "refresh": "node scripts/refresh-zoo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
