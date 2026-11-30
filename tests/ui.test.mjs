@@ -19,3 +19,14 @@ test('EN and FR dictionaries have the same keys and placeholders', () => {
   const vars = (s) => [...String(s).matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
   for (const k of Object.keys(en)) assert.deepEqual(vars(fr[k]), vars(en[k]), k);
 });
+
+test('day counts read naturally in English and French', async () => {
+  const { daysAgo, setLang, t } = await import('../src/i18n/index.mjs');
+  setLang('en', { persist: false });
+  assert.deepEqual([0, 1, 2].map(daysAgo), ['today', '1 day ago', '2 days ago']);
+  assert.equal(t('say.content', { ago: daysAgo(0) }), 'Fresh commit today. All good here!');
+  setLang('fr', { persist: false });
+  assert.deepEqual([0, 1, 2].map(daysAgo), ['aujourd’hui', 'il y a 1 jour', 'il y a 2 jours']);
+  assert.equal(t('say.content', { ago: daysAgo(1) }), 'Commit tout frais il y a 1 jour. Tout va bien !');
+  setLang('en', { persist: false });
+});

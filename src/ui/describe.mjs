@@ -1,4 +1,4 @@
-import { t } from '../i18n/index.mjs';
+import { t, daysAgo } from '../i18n/index.mjs';
 
 const isProblem = {
   hunger: (v) => v === 'peckish' || v === 'hungry' || v === 'starving',
@@ -36,10 +36,10 @@ export function speechFor(repo, a) {
       return (d.majorBehind ?? 0) >= 2 ? t('say.sick', { n: d.majorBehind }) : t('say.sick.bots', { n: d.botPrs ?? 0 });
     case 'dirty': return t('say.dirty', { n: repo.openIssues });
     case 'hungry': return t('say.hungry', { n: a.days });
-    case 'peckish': return t('say.peckish', { n: a.days });
-    case 'starving': return t('say.starving', { n: a.days });
+    case 'peckish': return t('say.peckish', { ago: daysAgo(a.days) });
+    case 'starving': return t('say.starving', { ago: daysAgo(a.days) });
     default:
       if (a.days == null) return t('say.unknown');
-      return t('say.content', { n: a.days });
+      return t('say.content', { ago: daysAgo(a.days) });
   }
 }

@@ -33,6 +33,13 @@ export function t(key, vars = {}) {
   return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? `{${k}}`));
 }
 
+export function daysAgo(n) {
+  const d = Math.max(0, Math.round(Number(n) || 0));
+  if (d === 0) return t('ago.today');
+  if (d === 1) return t('ago.one');
+  return t('ago.many', { n: formatNumber(d) });
+}
+
 export function formatDate(iso) {
   if (!iso) return '?';
   const d = new Date(iso);

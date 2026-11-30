@@ -1,6 +1,6 @@
 import { CONFIG } from '../config.mjs';
 import { createCreature } from '../creature/mascot.mjs';
-import { t, formatDate, formatNumber } from '../i18n/index.mjs';
+import { t, formatDate, formatNumber, daysAgo } from '../i18n/index.mjs';
 import { h, link, icon, safeGithubUrl } from './dom.mjs';
 import { speechFor, hasProblem } from './describe.mjs';
 
@@ -110,7 +110,7 @@ function whyPanel(repo, a) {
   const cop = repo.copilot;
 
   const hunger = [repo.lastCommitAt
-    ? t('why.hunger.days', { branch: repo.defaultBranch ?? 'HEAD', n: a.days, date: formatDate(repo.lastCommitAt) })
+    ? t('why.hunger.days', { branch: repo.defaultBranch ?? 'HEAD', ago: daysAgo(a.days), date: formatDate(repo.lastCommitAt) })
     : t('why.hunger.none')];
 
   const sick = [];
