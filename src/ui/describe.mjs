@@ -1,4 +1,5 @@
 import { t, daysAgo } from '../i18n/index.mjs';
+import { copilotIssues } from '../state/scoring.mjs';
 
 const isProblem = {
   hunger: (v) => v === 'peckish' || v === 'hungry' || v === 'starving',
@@ -27,7 +28,7 @@ export function speechFor(repo, a) {
   const c = repo.copilot ?? {};
   if (a.smiling) {
     if (c.prs > 0) return t('say.copilot.prs', { n: c.prs });
-    if (c.assignedIssues > 0) return t('say.copilot.assigned', { n: c.assignedIssues });
+    if (copilotIssues(c) > 0) return t('say.copilot.assigned', { n: copilotIssues(c) });
     return t('say.copilot.generic');
   }
   const d = repo.deps ?? {};

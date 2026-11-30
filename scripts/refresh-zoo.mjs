@@ -87,19 +87,20 @@ async function searchAll(q, fields) {
 }
 
 const PR_FIELDS = '... on PullRequest { repository { name owner { login } } merged createdAt }';
-const ISSUE_FIELDS = '... on Issue { repository { name owner { login } } state }';
+const ISSUE_FIELDS = '... on Issue { repository { name owner { login } } number state }';
 
 async function fetchSignals() {
   const scope = `user:${owner}`;
-  const [dependabot, renovate, copilotPrs, copilotIssues, reviewed] = [
+  const [dependabot, renovate, copilotPrs, copilotIssues, copilotAuthoredIssues, reviewed] = [
     await searchAll(`${scope} is:pr is:open author:app/dependabot`, PR_FIELDS),
     await searchAll(`${scope} is:pr is:open author:app/renovate`, PR_FIELDS),
     await searchAll(`${scope} is:pr author:app/copilot-swe-agent`, PR_FIELDS),
     await searchAll(`${scope} is:issue assignee:app/copilot-swe-agent`, ISSUE_FIELDS),
+    await searchAll(`${scope} is:issue author:app/copilot-swe-agent`, ISSUE_FIELDS),
     await searchAll(`${scope} is:pr reviewed-by:app/copilot-pull-request-reviewer`, PR_FIELDS),
   ];
-  console.log(`  dependabot ${dependabot.length} · renovate ${renovate.length} · copilot PRs ${copilotPrs.length} · copilot issues ${copilotIssues.length} · copilot reviews ${reviewed.length}`);
-  return aggregateSignals({ dependabot, renovate, copilotPrs, copilotIssues, reviewed });
+  console.log(`  dependabot ${dependabot.length} · renovate ${renovate.length} · copilot PRs ${copilotPrs.length} · copilot issues ${copilotIssues.length} assigned, ${copilotAuthoredIssues.length} opened · copilot reviews ${reviewed.length}`);
+  return aggregateSignals({ dependabot, renovate, copilotPrs, copilotIssues, copilotAuthoredIssues, reviewed });
 }
 
 async function rawFile(repo, path) {

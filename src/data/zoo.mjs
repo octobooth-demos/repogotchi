@@ -34,7 +34,7 @@ export function pathsFromNode(node) {
   return paths;
 }
 
-const emptyCopilot = () => ({ prs: 0, prsMerged: 0, lastPrAt: null, assignedIssues: 0, assignedOpen: 0, reviewedPrs: 0 });
+const emptyCopilot = () => ({ prs: 0, prsMerged: 0, lastPrAt: null, issues: 0, assignedIssues: 0, authoredIssues: 0, assignedOpen: 0, reviewedPrs: 0 });
 
 // node: GraphQL repository node. signals: per-repo search aggregates.
 export function mapRepoNode(node, signals = {}) {
@@ -79,7 +79,9 @@ export function mapRepoNode(node, signals = {}) {
 }
 
 // Group GraphQL search hits ({ repository: { name } }) by repo name.
-export function aggregateSignals({ dependabot = [], renovate = [], copilotPrs = [], copilotIssues = [], reviewed = [] }) {
+// copilotIssues = assigned to Copilot, copilotAuthoredIssues = opened by Copilot;
+// copilot.issues counts each issue once even when it is both.
+export function aggregateSignals({ dependabot = [], renovate = [], copilotPrs = [], copilotIssues = [], copilotAuthoredIssues = [], reviewed = [] }) {
   const by = new Map();
   const get = (name) => {
     if (!by.has(name)) by.set(name, { botPrs: 0, copilot: emptyCopilot() });
@@ -92,10 +94,22 @@ export function aggregateSignals({ dependabot = [], renovate = [], copilotPrs = 
     if (pr.merged) c.prsMerged++;
     if (!c.lastPrAt || pr.createdAt > c.lastPrAt) c.lastPrAt = pr.createdAt;
   }
+  const seen = new Set();
+  const countIssue = (issue) => {
+    const key = `${issue.repository.name}#${issue.number}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    get(issue.repository.name).copilot.issues++;
+  };
   for (const issue of copilotIssues) {
     const c = get(issue.repository.name).copilot;
     c.assignedIssues++;
     if (issue.state === 'OPEN') c.assignedOpen++;
+    countIssue(issue);
+  }
+  for (const issue of copilotAuthoredIssues) {
+    get(issue.repository.name).copilot.authoredIssues++;
+    countIssue(issue);
   }
   for (const pr of reviewed) get(pr.repository.name).copilot.reviewedPrs++;
   return by;

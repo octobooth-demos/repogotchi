@@ -47,6 +47,9 @@ export function dirtyLevel(counts, cfg = CONFIG) {
 const logShare = (n, saturateAt) =>
   n > 0 ? Math.min(1, Math.log1p(n) / Math.log1p(saturateAt)) : 0;
 
+// Issues opened by or assigned to Copilot, each counted once (older snapshots only have assignedIssues).
+export const copilotIssues = (copilot = {}) => copilot.issues ?? copilot.assignedIssues ?? 0;
+
 export function loveBreakdown(copilot = {}, cfg = CONFIG) {
   const L = cfg.love;
   const prs = copilot.prs ?? 0;
@@ -57,7 +60,7 @@ export function loveBreakdown(copilot = {}, cfg = CONFIG) {
   const parts = {
     prs: L.prs.max * logShare(prs, L.prs.saturateAt),
     merged: prs > 0 ? L.merged.max * Math.min(1, merged / prs) : 0,
-    assigned: L.assigned.max * logShare(copilot.assignedIssues ?? 0, L.assigned.saturateAt),
+    assigned: L.assigned.max * logShare(copilotIssues(copilot), L.assigned.saturateAt),
     reviews: L.reviews.max * logShare(copilot.reviewedPrs ?? 0, L.reviews.saturateAt),
     files: (files.instructions ? L.instructionsFile : 0) + Math.min(L.otherFiles.max, others * L.otherFiles.perFile),
   };

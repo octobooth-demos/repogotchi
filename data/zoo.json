@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-30T12:22:32.405Z",
+ "generatedAt": "2026-11-30T12:25:37.764Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -33,7 +33,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -114,7 +116,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -267,7 +271,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -309,7 +315,9 @@
     "prs": 1,
     "prsMerged": 1,
     "lastPrAt": "2026-04-23T10:21:12Z",
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -351,7 +359,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -504,7 +514,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -546,7 +558,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -600,7 +614,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -644,7 +660,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -686,7 +704,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -728,7 +748,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -883,7 +905,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -927,7 +951,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -969,7 +995,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1013,7 +1041,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1166,7 +1196,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1319,7 +1351,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1409,7 +1443,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 6,
     "files": {
@@ -1508,7 +1544,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1614,7 +1652,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1686,7 +1726,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1839,7 +1881,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1920,7 +1964,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -1964,7 +2010,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2006,7 +2054,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2050,7 +2100,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2149,7 +2201,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2193,7 +2247,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2237,7 +2293,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2279,7 +2337,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2328,7 +2388,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2481,7 +2543,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2553,7 +2617,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2607,7 +2673,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2710,7 +2778,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2870,7 +2940,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -2914,7 +2986,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3067,7 +3141,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3111,7 +3187,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3162,7 +3240,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3261,7 +3341,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3328,7 +3410,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3370,7 +3454,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3523,7 +3609,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3649,7 +3737,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -3802,7 +3892,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4016,7 +4108,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4067,7 +4161,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4109,7 +4205,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4158,7 +4256,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4200,7 +4300,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4244,7 +4346,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4288,7 +4392,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4332,7 +4438,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4381,7 +4489,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4425,7 +4535,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4506,7 +4618,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4659,7 +4773,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4738,7 +4854,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.1",
-      "latest": "7.0.3",
+      "latest": "7.0.2",
       "majorsBehind": 3,
       "status": "outdated"
      },
@@ -4794,7 +4910,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4947,7 +5065,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -4989,7 +5109,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5142,7 +5264,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5302,7 +5426,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5399,7 +5525,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5478,7 +5606,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.1",
-      "latest": "7.0.3",
+      "latest": "7.0.2",
       "majorsBehind": 3,
       "status": "outdated"
      },
@@ -5552,7 +5680,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5687,7 +5817,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5729,7 +5861,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5810,7 +5944,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5861,7 +5997,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5905,7 +6043,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -5947,7 +6087,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6028,7 +6170,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6070,7 +6214,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6155,7 +6301,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6272,7 +6420,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6432,7 +6582,9 @@
     "prs": 17,
     "prsMerged": 15,
     "lastPrAt": "2025-10-26T13:50:47Z",
+    "issues": 15,
     "assignedIssues": 15,
+    "authoredIssues": 0,
     "assignedOpen": 1,
     "reviewedPrs": 0,
     "files": {
@@ -6474,7 +6626,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6631,7 +6785,9 @@
     "prs": 5,
     "prsMerged": 3,
     "lastPrAt": "2026-05-17T10:16:56Z",
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 1,
     "files": {
@@ -6703,7 +6859,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6838,7 +6996,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {
@@ -6880,7 +7040,9 @@
     "prs": 0,
     "prsMerged": 0,
     "lastPrAt": null,
+    "issues": 0,
     "assignedIssues": 0,
+    "authoredIssues": 0,
     "assignedOpen": 0,
     "reviewedPrs": 0,
     "files": {

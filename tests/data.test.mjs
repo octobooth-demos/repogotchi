@@ -87,3 +87,21 @@ test('adopt input is validated strictly', () => {
   assert.deepEqual(parseRepoInput('https://github.com/helaili/unconference-me'), { owner: 'helaili', name: 'unconference-me' });
   for (const bad of ['', 'nope', 'a/b/c', '<x>/y', '-x/y', 'x/..', 'x/y z']) assert.equal(parseRepoInput(bad), null, bad);
 });
+
+test('issues opened by and assigned to Copilot count once', async () => {
+  const { aggregateSignals } = await import('../src/data/zoo.mjs');
+  const { copilotIssueUnion } = await import('../src/data/github-rest.mjs');
+  const { loveBreakdown } = await import('../src/state/scoring.mjs');
+  const issue = (number, state = 'CLOSED') => ({ repository: { name: 'r' }, number, state });
+  const c = aggregateSignals({
+    copilotIssues: [issue(1, 'OPEN'), issue(2)],
+    copilotAuthoredIssues: [issue(2), issue(3)],
+  }).get('r').copilot;
+  assert.deepEqual([c.issues, c.assignedIssues, c.authoredIssues, c.assignedOpen], [3, 2, 2, 1]);
+  const onlyAuthored = aggregateSignals({ copilotAuthoredIssues: [issue(7)] }).get('r').copilot;
+  assert.equal(onlyAuthored.issues, 1);
+  assert.equal(onlyAuthored.assignedOpen, 0);
+  assert.ok(loveBreakdown(onlyAuthored).assigned > 0);
+  assert.equal(copilotIssueUnion(2, 2, 1), 3);
+  assert.equal(copilotIssueUnion(1, 0, 0), 1);
+});

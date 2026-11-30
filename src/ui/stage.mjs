@@ -1,6 +1,7 @@
 import { CONFIG } from '../config.mjs';
 import { createCreature } from '../creature/mascot.mjs';
 import { t, formatDate, formatNumber, daysAgo } from '../i18n/index.mjs';
+import { copilotIssues } from '../state/scoring.mjs';
 import { h, link, icon, safeGithubUrl } from './dom.mjs';
 import { speechFor, hasProblem } from './describe.mjs';
 
@@ -137,7 +138,7 @@ function whyPanel(repo, a) {
       h('strong', { text: t('why.joy.score', { n: a.score }) }),
       t('why.joy.prs', { n: formatNumber(cop.prs), m: formatNumber(cop.prsMerged) }),
       cop.lastPrAt ? t('why.joy.last', { date: formatDate(cop.lastPrAt) }) : null,
-      t('why.joy.assigned', { n: formatNumber(cop.assignedIssues) }),
+      t('why.joy.assigned', { n: formatNumber(copilotIssues(cop)) }),
       t('why.joy.reviews', { n: formatNumber(cop.reviewedPrs) }),
       files.length ? t('why.joy.files', { list: files.join(', ') }) : t('why.joy.noFiles'),
     ];

@@ -25,7 +25,7 @@ All thresholds live in [`src/config.mjs`](src/config.mjs).
 | Dirty | open issues (PRs excluded) | dirty 3+ · filthy 8+ · an open issue assigned to Copilot counts ½ |
 | Copilot joy | Copilot-love score 0–100 | neutral < 10 · curious 10–34 · happy 35–64 · very happy 65+ |
 
-**Copilot-love score** (max points): PRs opened by the Copilot coding agent 45 (log scale, saturates near 20) · merge rate of those PRs 10 · issues assigned to Copilot 25 (log, saturates near 10) · PRs reviewed by Copilot 10 (log, saturates near 5) · Copilot files 10 (`.github/copilot-instructions.md` 5, plus up to 5 across `AGENTS.md`, `.github/agents/`, `.github/instructions/`, `.github/prompts/`, `.github/workflows/copilot-setup-steps.yml`).
+**Copilot-love score** (max points): PRs opened by the Copilot coding agent 45 (log scale, saturates near 20) · merge rate of those PRs 10 · issues opened by or assigned to Copilot, each counted once, 25 (log, saturates near 10) · PRs reviewed by Copilot 10 (log, saturates near 5) · Copilot files 10 (`.github/copilot-instructions.md` 5, plus up to 5 across `AGENTS.md`, `.github/agents/`, `.github/instructions/`, `.github/prompts/`, `.github/workflows/copilot-setup-steps.yml`).
 
 Needs stack. The pose follows the most severe need, but when Copilot joy is at least *happy* the creature keeps smiling and the problems stay visible. Missing data shows a **?** badge (unknown is never healthy). Go, Ruby and Maven projects only get the Dependabot signal and show a **partial** badge. Archived repos hibernate, empty repos are eggs, forks get a badge.
 
@@ -42,9 +42,9 @@ npm run refresh -- --owner some-user   # build a zoo for another owner
 
 ## Data sources and limits
 
-- **Zoo snapshot** (`scripts/refresh-zoo.mjs` → `data/zoo.json`): GitHub GraphQL in batches of 20 repos (last commit date, open issues, manifests, Copilot files) and the search API (Dependabot/Renovate PRs, `author:app/copilot-swe-agent` PRs, issues assigned to Copilot, PRs reviewed by `app/copilot-pull-request-reviewer`). Outdated versions come from the npm registry (fallback `api.deps.dev`) and PyPI; when a registry is unreachable the dependency is marked unknown instead of failing. Moods are computed in the browser, so tuning the config needs no refresh.
+- **Zoo snapshot** (`scripts/refresh-zoo.mjs` → `data/zoo.json`): GitHub GraphQL in batches of 20 repos (last commit date, open issues, manifests, Copilot files) and the search API (Dependabot/Renovate PRs, `author:app/copilot-swe-agent` PRs, issues opened by (`author:`) or assigned to (`assignee:`) Copilot (each issue counted once), PRs reviewed by `app/copilot-pull-request-reviewer`). Outdated versions come from the npm registry (fallback `api.deps.dev`) and PyPI; when a registry is unreachable the dependency is marked unknown instead of failing. Moods are computed in the browser, so tuning the config needs no refresh.
 - **Refresh**: [`refresh-zoo.yml`](.github/workflows/refresh-zoo.yml) runs daily (and on demand), commits the new snapshot and redeploys Pages. [`pages.yml`](.github/workflows/pages.yml) tests and deploys on every push to `main`.
-- **Live adoption**: unauthenticated REST calls from the browser (about 5 search calls and a few core calls per repo). GitHub allows 10 searches per minute and 60 core calls per hour without a token, so calls are queued, results are cached in `localStorage` for one hour, and the page tells you when the limit resets. You can paste a token in the optional field; it stays in memory only and is never stored.
+- **Live adoption**: unauthenticated REST calls from the browser (6 to 8 search calls and a few core calls per repo). GitHub allows 10 searches per minute and 60 core calls per hour without a token, so calls are queued, results are cached in `localStorage` for one hour, and the page tells you when the limit resets. You can paste a token in the optional field; it stays in memory only and is never stored.
 
 ## Project layout
 

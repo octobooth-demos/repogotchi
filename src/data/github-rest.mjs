@@ -50,6 +50,11 @@ async function api(path, { allow = [] } = {}) {
         const at = retryAfter ? new Date(Date.now() + retryAfter * 1000) : reset ? new Date(reset * 1000) : null;
         throw new RateLimitError(at, path.startsWith('/search') ? 'search' : 'core');
       }
+      // Secondary limits answer 403 with quota left; GitHub asks to wait about a minute.
+      const body = await res.clone().text().catch(() => '');
+      if (/secondary rate limit/i.test(body)) {
+        throw new RateLimitError(new Date(Date.now() + 60000), path.startsWith('/search') ? 'search' : 'core');
+      }
     }
     if (res.status === 404) throw new NotFoundError(path);
     if (!res.ok) throw new Error(`GitHub ${res.status}`);
@@ -175,6 +180,11 @@ export async function fetchLiveRepo(o, r, { onStep = () => {} } = {}) {
   const copilotPrs = await count(`${scope} is:pr author:app/copilot-swe-agent`, '&sort=created&order=desc');
   const copilotMerged = copilotPrs?.total_count ? await count(`${scope} is:pr is:merged author:app/copilot-swe-agent`) : { total_count: 0 };
   const assigned = await count(`${scope} is:issue assignee:app/copilot-swe-agent`);
+  const authored = await count(`${scope} is:issue author:app/copilot-swe-agent`);
+  // Search cannot OR two app qualifiers, so subtract the overlap (AND works).
+  const both = authored?.total_count && assigned?.total_count
+    ? await count(`${scope} is:issue author:app/copilot-swe-agent assignee:app/copilot-swe-agent`)
+    : { total_count: 0 };
   const reviewed = await count(`${scope} is:pr reviewed-by:app/copilot-pull-request-reviewer`);
 
   onStep('deps');
@@ -188,7 +198,7 @@ export async function fetchLiveRepo(o, r, { onStep = () => {} } = {}) {
   else if (checked.length && paths) depSummary.majorBehind = 0;
 
   const botPrs = dependabot == null && renovate == null ? null : (dependabot?.total_count ?? 0) + (renovate?.total_count ?? 0);
-  const searchesOk = [copilotPrs, assigned, reviewed].every((x) => x != null);
+  const searchesOk = [copilotPrs, assigned, authored, both, reviewed].every((x) => x != null);
 
   const repo = {
     owner,
@@ -216,7 +226,9 @@ export async function fetchLiveRepo(o, r, { onStep = () => {} } = {}) {
       prs: copilotPrs.total_count,
       prsMerged: copilotMerged?.total_count ?? 0,
       lastPrAt: copilotPrs.items?.[0]?.created_at ?? null,
+      issues: copilotIssueUnion(authored.total_count, assigned.total_count, both.total_count),
       assignedIssues: assigned.total_count,
+      authoredIssues: authored.total_count,
       assignedOpen: copilotAssignedOpen,
       reviewedPrs: reviewed.total_count,
       files: copilotFilesFrom(paths ?? []),
@@ -225,4 +237,9 @@ export async function fetchLiveRepo(o, r, { onStep = () => {} } = {}) {
   };
   writeCache(owner, name, repo);
   return { repo, cached: false };
+}
+
+// Issues opened by and/or assigned to Copilot, each counted once.
+export function copilotIssueUnion(authored, assigned, both) {
+  return Math.max(authored, assigned, authored + assigned - both);
 }
