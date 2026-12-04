@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T05:33:25.865Z",
+ "generatedAt": "2026-12-04T05:25:51.408Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -224,7 +224,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^2.6.11",
-      "latest": "3.5.46",
+      "latest": "3.5.47",
       "majorsBehind": 1,
       "status": "outdated"
      },
