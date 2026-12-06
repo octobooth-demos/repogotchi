@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T05:24:30.308Z",
+ "generatedAt": "2026-12-06T05:24:16.452Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -552,7 +552,7 @@
     "majorBehind": 0,
     "unknown": 0,
     "outdated": [],
-    "botPrs": 0
+    "botPrs": 1
    },
    "copilot": {
     "prs": 0,
@@ -1246,20 +1246,20 @@
       "status": "outdated"
      },
      {
+      "name": "@octokit/types",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^14.1.0",
+      "latest": "19.0.0",
+      "majorsBehind": 5,
+      "status": "outdated"
+     },
+     {
       "name": "@github/local-action",
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.2.1",
       "latest": "7.0.1",
-      "majorsBehind": 4,
-      "status": "outdated"
-     },
-     {
-      "name": "@octokit/types",
-      "ecosystem": "npm",
-      "manifest": "package.json",
-      "spec": "^14.1.0",
-      "latest": "18.0.0",
       "majorsBehind": 4,
       "status": "outdated"
      },
@@ -4854,7 +4854,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.1",
-      "latest": "7.0.3",
+      "latest": "7.0.4",
       "majorsBehind": 3,
       "status": "outdated"
      },
@@ -5036,7 +5036,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.9.6",
-      "latest": "6.2.19",
+      "latest": "6.3.0",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -5316,8 +5316,8 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^24.0.0",
-      "latest": "29.0.1",
-      "majorsBehind": 5,
+      "latest": "30.0.0",
+      "majorsBehind": 6,
       "status": "outdated"
      },
      {
@@ -5325,8 +5325,8 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^24.0.0",
-      "latest": "29.0.1",
-      "majorsBehind": 5,
+      "latest": "30.0.0",
+      "majorsBehind": 6,
       "status": "outdated"
      },
      {
@@ -5606,7 +5606,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.1",
-      "latest": "7.0.3",
+      "latest": "7.0.4",
       "majorsBehind": 3,
       "status": "outdated"
      },
