@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T05:24:21.252Z",
+ "generatedAt": "2026-12-20T05:23:41.938Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -413,7 +413,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.8",
+      "latest": "15.0.9",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -2442,7 +2442,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.8",
+      "latest": "15.0.9",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -3998,7 +3998,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.8",
+      "latest": "15.0.9",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -4663,7 +4663,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.8",
+      "latest": "15.0.9",
       "majorsBehind": 12,
       "status": "outdated"
      },
