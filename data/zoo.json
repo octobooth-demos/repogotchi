@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T05:25:40.993Z",
+ "generatedAt": "2026-12-23T05:24:14.300Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -215,7 +215,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^0.19.2",
-      "latest": "1.22.0",
+      "latest": "1.23.0",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -413,7 +413,16 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.9",
+      "latest": "15.0.10",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.4.0",
+      "latest": "11.1.0",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -441,15 +450,6 @@
       "manifest": "package.json",
       "spec": "~0.9.1",
       "latest": "9.0.0",
-      "majorsBehind": 9,
-      "status": "outdated"
-     },
-     {
-      "name": "nodemailer",
-      "ecosystem": "npm",
-      "manifest": "package.json",
-      "spec": "^1.4.0",
-      "latest": "10.6.10",
       "majorsBehind": 9,
       "status": "outdated"
      },
@@ -1533,7 +1533,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.11.8",
-      "latest": "4.4.1",
+      "latest": "4.4.2",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -1834,7 +1834,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^1.11.1",
-      "latest": "3.17.0",
+      "latest": "3.17.1",
       "majorsBehind": 2,
       "status": "outdated"
      },
@@ -2442,7 +2442,16 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.9",
+      "latest": "15.0.10",
+      "majorsBehind": 10,
+      "status": "outdated"
+     },
+     {
+      "name": "nodemailer",
+      "ecosystem": "npm",
+      "manifest": "package.json",
+      "spec": "^1.4.0",
+      "latest": "11.1.0",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -2461,15 +2470,6 @@
       "manifest": "package.json",
       "spec": "~0.9.1",
       "latest": "9.0.0",
-      "majorsBehind": 9,
-      "status": "outdated"
-     },
-     {
-      "name": "nodemailer",
-      "ecosystem": "npm",
-      "manifest": "package.json",
-      "spec": "^1.4.0",
-      "latest": "10.6.10",
       "majorsBehind": 9,
       "status": "outdated"
      },
@@ -2758,7 +2758,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^0.18.1",
-      "latest": "1.22.0",
+      "latest": "1.23.0",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -3085,7 +3085,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^12.12.0",
-      "latest": "16.6.0",
+      "latest": "16.7.0",
       "majorsBehind": 4,
       "status": "outdated"
      },
@@ -3998,7 +3998,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.9",
+      "latest": "15.0.10",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -4663,7 +4663,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.9",
+      "latest": "15.0.10",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -6409,7 +6409,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.8.5",
-      "latest": "4.4.1",
+      "latest": "4.4.2",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -6571,7 +6571,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.10.2",
-      "latest": "4.4.1",
+      "latest": "4.4.2",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -6702,8 +6702,8 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^8.0.7",
-      "latest": "10.6.10",
-      "majorsBehind": 2,
+      "latest": "11.1.0",
+      "majorsBehind": 3,
       "status": "outdated"
      },
      {
@@ -6976,7 +6976,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^0.17.1",
-      "latest": "1.22.0",
+      "latest": "1.23.0",
       "majorsBehind": 1,
       "status": "outdated"
      },
