@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T05:26:31.709Z",
+ "generatedAt": "2026-12-29T05:32:09.975Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -413,7 +413,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.17",
+      "latest": "15.0.19",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -1340,7 +1340,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^28.11.0",
-      "latest": "29.18.14",
+      "latest": "29.18.15",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -1632,7 +1632,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^1.17.2",
-      "latest": "3.1.14",
+      "latest": "3.1.15",
       "majorsBehind": 2,
       "status": "outdated"
      },
@@ -2190,7 +2190,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.0",
-      "latest": "6.1.6",
+      "latest": "6.1.7",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -2442,7 +2442,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.13",
-      "latest": "15.0.17",
+      "latest": "15.0.19",
       "majorsBehind": 10,
       "status": "outdated"
      },
@@ -2857,7 +2857,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.59.1",
-      "latest": "8.77.0",
+      "latest": "8.79.0",
       "majorsBehind": 3,
       "status": "outdated"
      },
@@ -3330,7 +3330,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.0",
-      "latest": "6.1.6",
+      "latest": "6.1.7",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -3998,7 +3998,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.17",
+      "latest": "15.0.19",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -4663,7 +4663,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "~3.2.9",
-      "latest": "15.0.17",
+      "latest": "15.0.19",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -4899,7 +4899,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^16.8.1",
-      "latest": "17.1.0",
+      "latest": "17.2.0",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -5235,7 +5235,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^28.8.3",
-      "latest": "29.18.14",
+      "latest": "29.18.15",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -5514,7 +5514,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.0",
-      "latest": "5.6.1",
+      "latest": "5.6.2",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -5660,7 +5660,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^16.8.1",
-      "latest": "17.1.0",
+      "latest": "17.2.0",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -5752,7 +5752,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^27.6.3",
-      "latest": "29.18.14",
+      "latest": "29.18.15",
       "majorsBehind": 2,
       "status": "outdated"
      },
@@ -5933,7 +5933,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^5.0.0",
-      "latest": "6.1.6",
+      "latest": "6.1.7",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -6290,7 +6290,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.14.0",
-      "latest": "5.6.1",
+      "latest": "5.6.2",
       "majorsBehind": 2,
       "status": "outdated"
      }
