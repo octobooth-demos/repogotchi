@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T05:26:13.598Z",
+ "generatedAt": "2027-01-02T05:23:54.550Z",
  "owner": "helaili",
  "repoCount": 81,
  "repos": [
@@ -876,7 +876,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^1.10.0",
-      "latest": "8.10.0",
+      "latest": "8.10.1",
       "majorsBehind": 7,
       "status": "outdated"
      },
@@ -1340,7 +1340,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^28.11.0",
-      "latest": "29.19.0",
+      "latest": "29.19.2",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -3654,7 +3654,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": ">=2.7.2 <=2.13.2",
-      "latest": "14.1.4",
+      "latest": "14.1.5",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -3791,7 +3791,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "2.x",
-      "latest": "14.1.4",
+      "latest": "14.1.5",
       "majorsBehind": 12,
       "status": "outdated"
      },
@@ -5235,7 +5235,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^28.8.3",
-      "latest": "29.19.0",
+      "latest": "29.19.2",
       "majorsBehind": 1,
       "status": "outdated"
      },
@@ -5514,7 +5514,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^4.0.0",
-      "latest": "5.6.2",
+      "latest": "5.7.0",
       "majorsBehind": 1,
       "status": "outdated"
      }
@@ -5752,7 +5752,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^27.6.3",
-      "latest": "29.19.0",
+      "latest": "29.19.2",
       "majorsBehind": 2,
       "status": "outdated"
      },
@@ -6290,7 +6290,7 @@
       "ecosystem": "npm",
       "manifest": "package.json",
       "spec": "^3.14.0",
-      "latest": "5.6.2",
+      "latest": "5.7.0",
       "majorsBehind": 2,
       "status": "outdated"
      }
